@@ -1,0 +1,22 @@
+<svg width="200" height="150" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="chickenGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#795548;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FF5722;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="200" height="150" fill="url(#chickenGradient)" rx="10"/>
+  <!-- Plate -->
+  <ellipse cx="100" cy="80" rx="55" ry="25" fill="white" opacity="0.9"/>
+  <!-- Chicken pieces -->
+  <ellipse cx="75" cy="70" rx="8" ry="5" fill="#D2691E"/>
+  <ellipse cx="95" cy="65" rx="7" ry="4" fill="#8B4513"/>
+  <ellipse cx="115" cy="75" rx="6" ry="4" fill="#A0522D"/>
+  <ellipse cx="135" cy="70" rx="8" ry="5" fill="#CD853F"/>
+  <!-- Bones -->
+  <ellipse cx="75" cy="70" rx="2" ry="1" fill="white"/>
+  <ellipse cx="95" cy="65" rx="2" ry="1" fill="white"/>
+  <ellipse cx="115" cy="75" rx="2" ry="1" fill="white"/>
+  <ellipse cx="135" cy="70" rx="2" ry="1" fill="white"/>
+  <text x="100" y="135" text-anchor="middle" fill="white" font-family="Arial" font-size="12" font-weight="bold">Chicken Meals</text>
+</svg>
